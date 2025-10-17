@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employer Dashboard</title>
+    <link rel="stylesheet" href="desktop-style.css">
+    <link rel="stylesheet" href="mobile-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <img src="https://via.placeholder.com/150" alt="Company Logo" class="logo">
+                <h3>Admin Panel</h3>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#" class="nav-link" data-section="employee-management">Employees</a></li>
+                <li><a href="#" class="nav-link" data-section="attendance-records">Attendance</a></li>
+                <li><a href="#" class="nav-link" data-section="leave-requests">Leave Requests</a></li>
+                <li><a href="#" class="nav-link" data-section="id-generator">ID Generator</a></li>
+                <li><a href="#" id="logout-btn">Log Out</a></li>
+            </ul>
+        </nav>
+        <button class="hamburger" id="hamburger-menu">&#9776;</button>
+
+        <main class="main-content">
+            <section id="home" class="content-section active">
+                <h1>Employer Dashboard</h1>
+                <p>Manage your team efficiently.</p>
+            </section>
+
+            <section id="employee-management" class="content-section hidden">
+                <h2>Employee Management</h2>
+                <div class="table-container">
+                    <table id="employees-table">
+                        <thead>
+                            <tr>
+                                <th>Employee ID</th>
+                                <th>Name</th>
+                                <th>Position</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="attendance-records" class="content-section hidden">
+                <h2>Search Attendance Records</h2>
+                <div class="controls">
+                    <input type="text" id="search-employee-id" placeholder="Enter Employee ID to search">
+                    <button class="btn btn-primary" id="search-attendance-btn">Search</button>
+                </div>
+                <div class="table-container">
+                    <table id="search-attendance-table">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Clock In</th>
+                                <th>Clock Out</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            </tbody>
+                    </table>
+                </div>
+            </section>
+            
+            <section id="leave-requests" class="content-section hidden">
+                <h2>Pending Leave Requests</h2>
+                <div class="table-container">
+                    <table id="leave-requests-table">
+                        <thead>
+                            <tr>
+                                <th>Employee ID</th>
+                                <th>Leave Type</th>
+                                <th>Dates</th>
+                                <th>Reason</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="id-generator" class="content-section hidden">
+                <h2>Create New Employee ID</h2>
+                <form id="create-employee-form" class="card">
+                    <div class="input-group">
+                        <label for="employee-name">Full Name</label>
+                        <input type="text" id="employee-name" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="employee-position">Position</label>
+                        <input type="text" id="employee-position" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Create Employee</button>
+                    <div id="generated-id-display" class="info-box hidden">
+                        <h4>New Employee Created!</h4>
+                        <p>ID: <strong id="new-employee-id"></strong></p>
+                    </div>
+                </form>
+            </section>
+        </main>
+    </div>
+    
+    <script src="script-backend.js"></script>
+    <script src="script-frontend.js"></script>
+</body>
+</html>

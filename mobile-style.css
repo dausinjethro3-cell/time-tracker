@@ -1,0 +1,60 @@
+@media (max-width: 768px) {
+    /* --- Login & Signup --- */
+    .container {
+        padding: 1rem;
+    }
+
+    .form-container {
+        padding: 1.5rem;
+    }
+
+    /* --- Dashboard --- */
+    .dashboard-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100%;
+        z-index: 1000;
+        transform: translateX(-100%); /* Hide sidebar by default */
+    }
+
+    .sidebar.show {
+        transform: translateX(0);
+    }
+    
+    .main-content {
+        padding: 1rem;
+        margin-top: 60px; /* Space for the hamburger menu bar */
+    }
+
+    .hamburger {
+        display: block;
+        position: fixed;
+        top: 15px;
+        left: 15px;
+        z-index: 1001;
+        background: var(--card-bg);
+        border: none;
+        font-size: 1.5rem;
+        padding: 0.5rem 0.8rem;
+        border-radius: 8px;
+        box-shadow: 0 4px 10px var(--shadow-color);
+        cursor: pointer;
+    }
+
+    .leave-counts {
+        flex-direction: column;
+    }
+
+    h1, h2 {
+        font-size: 1.5rem;
+    }
+    
+    .btn {
+        padding: 12px;
+    }
+}

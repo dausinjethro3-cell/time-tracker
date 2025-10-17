@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Time Tracker - Login</title>
+    <link rel="stylesheet" href="desktop-style.css">
+    <link rel="stylesheet" href="mobile-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        .message { text-align: center; font-size: 0.9em; margin-top: 10px; font-weight: 600; }
+        .message.error { color: #D8000C; }
+        .message.success { color: #4F8A10; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- LOGIN FORM -->
+        <div class="form-container" id="login-container">
+            <img src="https://via.placeholder.com/150" alt="Company Logo" class="logo">
+            <h2>Welcome Back!</h2>
+            <p>Please log in to your account.</p>
+            <form id="login-form">
+                <input type="text" id="login-employee-id" placeholder="Employee ID" required>
+                <input type="password" id="login-password" placeholder="Password" required>
+                <p id="message-area" class="message"></p>
+                <button type="submit" class="btn btn-primary">Log In</button>
+            </form>
+            <div class="form-footer">
+                <a href="#" id="show-signup-link">Sign Up</a>
+            </div>
+        </div>
+
+        <!-- SIGNUP FORM -->
+        <div class="form-container hidden" id="signup-container">
+            <img src="https://via.placeholder.com/150" alt="Company Logo" class="logo">
+            <h2>Create Account</h2>
+            <form id="signup-form">
+                <input type="text" id="signup-employee-id" placeholder="Employee ID (Provided by Employer)" required>
+                <input type="password" id="signup-password" placeholder="New Password" required>
+                <input type="password" id="signup-repeat-password" placeholder="Repeat Password" required>
+                <p id="message-area-signup" class="message"></p>
+                <button type="submit" class="btn btn-primary">Sign Up</button>
+            </form>
+            <div class="form-footer">
+                <a href="#" id="show-login-link">Already have an account? Log In</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script-backend.js"></script>
+    <script src="script-frontend.js"></script>
+</body>
+</html>
